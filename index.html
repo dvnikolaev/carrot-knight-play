@@ -6,13 +6,15 @@
     <meta name="theme-color" content="#12233c" />
     <link rel="icon" href="./game/icon.webp" />
     <title>Морковный рыцарь · Зачарованный лес</title>
-    <script type="module" crossorigin src="./assets/index-31XkUjG8.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DoZYpI3u.css">
+    <script type="module" crossorigin src="./assets/index-Cf0u4p_3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BQT1JKAO.css">
   </head>
   <body>
     <main id="stage">
       <div id="canvas"></div>
       <div id="home">
+        <div class="meadow" aria-hidden="true"></div>
+        <div class="fireflies" aria-hidden="true"></div>
         <img id="crest" src="./game/crest.webp" alt="Морковный рыцарь" fetchpriority="high" />
         <div id="loader">
           <progress max="1" value="0"></progress>
@@ -20,7 +22,7 @@
         </div>
         <div id="start" hidden>
           <button class="primary" id="play">В забег! <i class="play"></i></button>
-          <div class="location">Зачарованный лес</div>
+          <div class="location plaque">Зачарованный лес</div>
         </div>
         <div id="tools">
           <button class="round" id="sound" aria-label="Звук"></button>
@@ -37,6 +39,7 @@
           <div id="title" class="box"></div>
           <div class="bar">
             <div id="fill"></div>
+            <i></i><i></i><i></i>
             <img src="./game/flag.webp" alt="" />
           </div>
           <span id="points"></span>
@@ -49,7 +52,7 @@
         <output id="incoming" class="sr-only" aria-label="Летящие снаряды"></output>
         <div id="keys"></div>
         <button id="special" aria-label="Абсолютный щит">
-          <img src="./game/power.webp" alt="" /><span>Пробел</span>
+          <img src="./game/aegis.webp" alt="" /><span>Пробел</span>
         </button>
       </div>
       <div id="modal" hidden></div>
